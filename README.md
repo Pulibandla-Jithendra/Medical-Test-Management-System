@@ -18,7 +18,9 @@ For real API-backed registration and login, follow [`backend/medicore/README.md`
 
 - `frontend/` — HTML, CSS and Vanilla JavaScript client.
 - `backend/medicore/` — Java 21, Spring Boot, Maven, MySQL and Flyway API.
-- `documentation/` — requirements, architecture, database, API and team plans, plus the original project report.
+- `documentation/` — [project report](documentation/Medical_Test_Management_System_SE_Project_Report.pdf),
+  [presentation](documentation/MTMS_Presentation.pptx), requirements, architecture, database,
+  API design and team plans.
 
 ## Vercel
 
